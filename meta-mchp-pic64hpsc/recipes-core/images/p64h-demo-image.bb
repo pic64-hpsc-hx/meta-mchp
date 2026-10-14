@@ -36,6 +36,7 @@ IMAGE_INSTALL += "\
     ethtool \
     iperf3 \
     iproute2 \
+    iproute2-tc \
     iproute2-rdma \
     iputils-ping \
     rdma-core \
