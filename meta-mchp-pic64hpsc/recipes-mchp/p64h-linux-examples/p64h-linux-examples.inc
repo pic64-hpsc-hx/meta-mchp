@@ -1,5 +1,5 @@
 SRC_URI = "git://git@github.com/pic64-hpsc-hx/p64h-linux-examples.git;protocol=ssh;nobranch=1"
-SRCREV = "029a52fbdae31b7e1fb9c9bc3d7608b4c4d0fa57"
+SRCREV = "9ef9524a73c605780a494fd8afb2fcd46c6b5a07"
 
 S = "${WORKDIR}/git"
 
