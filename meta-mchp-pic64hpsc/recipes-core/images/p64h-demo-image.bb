@@ -22,6 +22,7 @@ IMAGE_INSTALL += " \
     util-linux-mount \
     util-linux-fsck \
     util-linux-mkfs \
+    util-linux-lsblk \
     mtd-utils \
     mmc-utils \
     e2fsprogs \
