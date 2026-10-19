@@ -44,3 +44,8 @@ IMAGE_INSTALL += "\
     rdma-core \
     tcpdump \
 "
+
+# NVM testing utilities
+IMAGE_INSTALL += " \
+    fio \
+"
