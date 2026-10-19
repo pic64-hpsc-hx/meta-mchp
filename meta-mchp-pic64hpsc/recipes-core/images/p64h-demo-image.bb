@@ -29,6 +29,7 @@ IMAGE_INSTALL += " \
     libgpiod-tools \
     i2c-tools \
     pciutils \
+    usbutils \
     linuxptp \
 "
 
