@@ -22,7 +22,6 @@ MACHINE_EXTRA_RRECOMMENDS = " \
     kernel-module-p64h-pcie \
     kernel-module-p64h-pie \
     kernel-module-p64h-uio \
-    kernel-module-spi-microchip-p64h-xspi \
     kernel-module-x288-l2pf \
 "
 
