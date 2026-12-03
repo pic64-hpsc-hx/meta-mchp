@@ -24,6 +24,7 @@ EXTRA_OEMAKE += "\
     I=${D} \
     FW_TEXT_START=${RISCV_SBI_FW_TEXT_START} \
     PLATFORM_DEFCONFIG=${RISCV_SBI_DEFCONFIG} \
+    FW_PAYLOAD=N \
 "
 EXTRA_OEMAKE:append:toolchain-clang = " LLVM=y"
 
@@ -37,11 +38,9 @@ do_install() {
 	# At the moment just delete them to avoid warnings
 	rm -r ${D}/include
 	rm -r ${D}/lib*
-	rm -r ${D}/share/opensbi/*/${RISCV_SBI_PLAT}/firmware/payloads
 }
 
 do_deploy () {
-	install -m 755 ${D}/share/opensbi/*/${RISCV_SBI_PLAT}/firmware/fw_payload.* ${DEPLOYDIR}/
 	install -m 755 ${D}/share/opensbi/*/${RISCV_SBI_PLAT}/firmware/fw_jump.* ${DEPLOYDIR}/
 	install -m 755 ${D}/share/opensbi/*/${RISCV_SBI_PLAT}/firmware/fw_dynamic.* ${DEPLOYDIR}/
 }
@@ -49,7 +48,6 @@ do_deploy () {
 addtask deploy before do_build after do_install
 
 FILES:${PN} += "/share/opensbi/*/${RISCV_SBI_PLAT}/firmware/fw_jump.*"
-FILES:${PN} += "/share/opensbi/*/${RISCV_SBI_PLAT}/firmware/fw_payload.*"
 FILES:${PN} += "/share/opensbi/*/${RISCV_SBI_PLAT}/firmware/fw_dynamic.*"
 
 COMPATIBLE_HOST = "(riscv64|riscv32).*"
