@@ -7,5 +7,5 @@ LIC_FILES_CHKSUM = "file://Licenses/README;beginline=1;endline=22;md5=b20e22cd4f
 DEPENDS += "coreutils-native gnutls-native"
 
 SRC_URI = "git://github.com/pic64-hpsc-hx/u-boot-mchp.git;protocol=http;branch=${UBRANCH}"
-SRCREV	= "30bc338b159f5953a5c6bd7e254f92acc717577a"
-UBRANCH = "u-boot-2024.07-mchp+p64h"
+SRCREV	= "80b0fb4c7676210e7a8ef2dc075b2e8925ec700d"
+UBRANCH = "u-boot-2026.07-mchp+p64h"

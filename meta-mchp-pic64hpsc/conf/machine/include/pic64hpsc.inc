@@ -32,7 +32,7 @@ MACHINE_ESSENTIAL_EXTRA_RRECOMMENDS = " \
 
 # U-Boot
 PREFERRED_PROVIDER_virtual/bootloader = "u-boot-mchp"
-PREFERRED_VERSION_u-boot-mchp = "2024.07+p64h"
+PREFERRED_VERSION_u-boot-mchp = "2026.07+p64h"
 UBOOT_MACHINE = "microchip_p64h_defconfig"
 
 # OpenSBI
