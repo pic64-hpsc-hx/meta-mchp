@@ -19,7 +19,7 @@ LIC_FILES_CHKSUM = "file://COPYING;md5=6bc538ed5bd9a7fc9398086aedcd7e46"
 
 LINUX_VERSION = "6.18.35"
 KBRANCH = "linux-6.18.35-mchp+p64h"
-SRCREV = "892a39fb0bb85ace05ea8a6db5ae7088de025b28"
+SRCREV = "258ae12fb6ad0a1c1529985f7f2e7582f75cf387"
 
 # do_kernel_configcheck: config analysis failed when running 'symbol_why.py ...
 # This will be fixed migrating to Yocto 6.0 (Wrynose)
