@@ -36,10 +36,10 @@ PREFERRED_VERSION_u-boot-mchp = "2026.07+p64h"
 UBOOT_MACHINE = "microchip_p64h_defconfig"
 
 # OpenSBI
-PREFERRED_VERSION_opensbi = "1.8.1"
+PREFERRED_VERSION_opensbi = "1.9"
 RISCV_SBI_FW_TEXT_START = "0x4000000000"
 RISCV_SBI_PLAT ?= "generic"
-RISCV_SBI_DEFCONFIG ?= "hpsc-defconfig"
+RISCV_SBI_DEFCONFIG ?= "p64h-defconfig"
 
 # RDMA
 PACKAGECONFIG:append:pn-iproute2 = " rdma"
