@@ -49,3 +49,8 @@ IMAGE_INSTALL += "\
 IMAGE_INSTALL += " \
     fio \
 "
+
+# Performance counter testing utilities
+IMAGE_INSTALL += " \
+    perf \
+"
